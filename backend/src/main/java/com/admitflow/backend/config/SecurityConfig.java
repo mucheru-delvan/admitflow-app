@@ -11,7 +11,7 @@ public class SecurityConfig {
     SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
         http.csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(a -> a
-                .requestMatchers("/actuator/health/**").permitAll()
+                .requestMatchers("/actuator/health/**", "/api/v1/applications/**").permitAll()
                 .anyRequest().authenticated());
         return http.build();
     }
