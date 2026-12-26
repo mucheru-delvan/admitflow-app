@@ -7,7 +7,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("/api/v1/applications")
+@RequestMapping("/api/v1/enrolments")
 public class ApplicationController {
 
     private final EnrolmentService enrolmentService;
