@@ -17,6 +17,7 @@ public class SecurityConfig {
         http.csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(a -> a
                 .requestMatchers("/actuator/health/**", "/error").permitAll()
+                .requestMatchers(HttpMethod.GET, "/api/v1/institutions/*/courses").permitAll()
                 // Applicant side: the service checks staff login OR the applicant's access code.
                 .requestMatchers(HttpMethod.POST, "/api/v1/applications").permitAll()
                 .requestMatchers(HttpMethod.GET, "/api/v1/applications/*").permitAll()
