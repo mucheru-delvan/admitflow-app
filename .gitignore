@@ -1,4 +1,5 @@
 target/
+out/
 node_modules/
 .env
 .idea/
@@ -7,4 +8,5 @@ node_modules/
 # Client files stay out of version control (BRD annexure A.4)
 *.xlsx
 *.xls
+*.csv
 *BRD*.pdf
